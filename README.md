@@ -4,7 +4,7 @@
 - Foundations → Networking → Security Engineer
 
 ## Certificates
-- [Cybrary Orientation](Certificates/Cybrary-Orientation.pdf)
+- [Cybrary Orientation](Certificates/cybrary-cert-cybrary-orientation-2025.pdf)
 - [Careers in Cybersecurity](Certificates/Cybrary-Careers-in-Cybersecurity.pdf)
 
 ## Next Steps
